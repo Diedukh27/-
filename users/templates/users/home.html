@@ -1,0 +1,10 @@
+{% extends 'users/layout.html' %}
+
+{% block content %}
+    <h1>Головна сторінка</h1>
+    {% if user.is_authenticated %}
+        <p>Ви увійшли як {{ user.email }}.</p>
+    {% else %}
+        <p>Ви не авторизовані.</p>
+    {% endif %}
+{% endblock %}
